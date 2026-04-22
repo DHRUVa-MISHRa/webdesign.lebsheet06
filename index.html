@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Sheet 06 - Single Program</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Static Web Page using HTML, CSS and JavaScript</h1>
+        <p>This is a single integrated program for Lab Sheet-06.</p>
+    </header>
+
+    <nav>
+        <ul class="navbar">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#list">Lists</a></li>
+            <li><a href="#table">Table</a></li>
+            <li><a href="#form">Form</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="box">
+            <h2>Home Section</h2>
+            <p>
+                This webpage demonstrates the use of <b>HTML</b>, <i>CSS</i>, and
+                <u>JavaScript</u> in a single project.
+            </p>
+            <img src="./image1s.jpg" alt="Sample Image">
+            <p>
+                Visit
+                <a href="https://www.google.com" target="_blank">Google</a>
+                for more information.
+            </p>
+            <button onclick="showMessage()">Click for Alert</button>
+        </section>
+
+        <section id="about" class="box">
+            <h2>About Section</h2>
+            <p id="changeText">This text will change when you click the button.</p>
+            <button onclick="changeText()">Change Text</button>
+            <button onclick="changeBackground()">Change Background</button>
+        </section>
+
+        <section id="list" class="box">
+            <h2>Ordered and Unordered Lists</h2>
+
+            <h3>Ordered List</h3>
+            <ol>
+                <li>HTML Basics</li>
+                <li>CSS Styling</li>
+                <li>JavaScript Functions</li>
+            </ol>
+
+            <h3>Unordered List</h3>
+            <ul>
+                <li>Web Browser</li>
+                <li>VS Code</li>
+                <li>Internet Connection</li>
+            </ul>
+        </section>
+
+        <section id="table" class="box">
+            <h2>Student Table</h2>
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Course</th>
+                    <th>Semester</th>
+                </tr>
+                <tr>
+                    <td>Rahul</td>
+                    <td>MCA</td>
+                    <td>II</td>
+                </tr>
+                <tr>
+                    <td>Priya</td>
+                    <td>MCA</td>
+                    <td>II</td>
+                </tr>
+                <tr>
+                    <td>Aman</td>
+                    <td>MCA</td>
+                    <td>II</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="form" class="box">
+            <h2>Simple Form Validation</h2>
+            <form onsubmit="return validateForm()">
+                <label for="name">Enter Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+
+                <label for="email">Enter Email:</label>
+                <input type="text" id="email" placeholder="Enter your email">
+
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+
+        <section id="contact" class="box">
+            <h2>Contact Section</h2>
+            <p>Email: student@example.com</p>
+            <p>Phone: +91 9876543210</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MCA II Semester | Lab Sheet 06 Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
